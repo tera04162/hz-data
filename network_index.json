@@ -11334,5 +11334,24 @@
   "priceBand": "3~5만원",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "ha178",
+  "site": "h.assetreport",
+  "title": "하스카프베리 효능 어디까지 사실? 식약처 적발과 가격 8종 비교",
+  "url": "https://h.assetreport.kr/2026/11/haskap-berry-benefits-price-guide-2026.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-11-29",
+  "tab": "건강",
+  "parts": [
+   "정신/수면"
+  ],
+  "type": "제품",
+  "price": 20150,
+  "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
  }
 ]
