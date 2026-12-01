@@ -1,66 +1,66 @@
 {
- "checked": "2026-11-30T20:33:35Z",
+ "checked": "2026-12-01T10:59:33Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9520,
+   "rows": 9521,
    "first": "1990-01-04",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7603,
+   "rows": 7604,
    "first": "1996-07-02",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13086,
+   "rows": 13087,
    "first": "1975-01-02",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6916,
+   "rows": 6917,
    "first": "2000-01-03",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "vix",
-   "rows": 9326,
+   "rows": 9327,
    "first": "1990-01-02",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "hyg",
-   "rows": 4940,
+   "rows": 4942,
    "first": "2007-04-11",
-   "last": "2026-11-25",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 2,
    "ok": true,
    "errors": []
   },
   {
    "id": "us10y",
-   "rows": 16211,
+   "rows": 16212,
    "first": "1962-01-02",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": [
     "dbnomics:FED/H15/RIFLGFCY10_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out"
@@ -68,10 +68,10 @@
   },
   {
    "id": "us2y",
-   "rows": 12619,
+   "rows": 12620,
    "first": "1976-06-01",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": [
     "dbnomics:FED/H15/RIFLGFCY02_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out"
@@ -79,9 +79,9 @@
   },
   {
    "id": "usdkrw",
-   "rows": 5610,
+   "rows": 5611,
    "first": "2004-04-12",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -99,28 +99,28 @@
   },
   {
    "id": "wti",
-   "rows": 6596,
+   "rows": 6597,
    "first": "2000-08-23",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6585,
+   "rows": 6586,
    "first": "2000-08-30",
-   "last": "2026-11-27",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "btc",
-   "rows": 4151,
+   "rows": 4152,
    "first": "2015-07-20",
-   "last": "2026-11-29",
-   "changed": 0,
+   "last": "2026-11-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
