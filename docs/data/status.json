@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-01T10:59:33Z",
+ "checked": "2026-12-02T05:04:10Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9521,
    "first": "1990-01-04",
    "last": "2026-12-01",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,43 +15,43 @@
    "rows": 7604,
    "first": "1996-07-02",
    "last": "2026-12-01",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13087,
+   "rows": 13088,
    "first": "1975-01-02",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6917,
+   "rows": 6918,
    "first": "2000-01-03",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "vix",
-   "rows": 9327,
+   "rows": 9328,
    "first": "1990-01-02",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "hyg",
-   "rows": 4942,
+   "rows": 4943,
    "first": "2007-04-11",
-   "last": "2026-11-30",
-   "changed": 2,
+   "last": "2026-12-01",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -60,10 +60,11 @@
    "rows": 16212,
    "first": "1962-01-02",
    "last": "2026-11-30",
-   "changed": 1,
-   "ok": true,
+   "changed": 0,
+   "ok": false,
    "errors": [
-    "dbnomics:FED/H15/RIFLGFCY10_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out"
+    "dbnomics:FED/H15/RIFLGFCY10_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out",
+    "treasury:10 Yr -> GET 실패: home.treasury.gov :: HTTP Error 404: Not Found"
    ]
   },
   {
@@ -71,10 +72,11 @@
    "rows": 12620,
    "first": "1976-06-01",
    "last": "2026-11-30",
-   "changed": 1,
-   "ok": true,
+   "changed": 0,
+   "ok": false,
    "errors": [
-    "dbnomics:FED/H15/RIFLGFCY02_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out"
+    "dbnomics:FED/H15/RIFLGFCY02_N.B -> GET 실패: api.db.nomics.world :: The read operation timed out",
+    "treasury:2 Yr -> GET 실패: home.treasury.gov :: HTTP Error 404: Not Found"
    ]
   },
   {
@@ -99,27 +101,27 @@
   },
   {
    "id": "wti",
-   "rows": 6597,
+   "rows": 6598,
    "first": "2000-08-23",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6586,
+   "rows": 6587,
    "first": "2000-08-30",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "btc",
-   "rows": 4152,
+   "rows": 4153,
    "first": "2015-07-20",
-   "last": "2026-11-30",
+   "last": "2026-12-01",
    "changed": 1,
    "ok": true,
    "errors": []
