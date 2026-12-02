@@ -11353,5 +11353,103 @@
   "priceBand": "1~3만원",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "hz219",
+  "site": "healthzzang",
+  "title": "시알큐 효능 진짜일까? 성분·가격·후기·부작용 총정리",
+  "url": "https://www.healthzzang.com/2026/12/sialq-ciarque-review-ingredients-price-side-effects.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-02",
+  "tab": "건강",
+  "parts": [
+   "생식기/전립선",
+   "전신/면역"
+  ],
+  "type": "제품",
+  "price": 89400,
+  "priceBand": "5~10만원",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "ha179",
+  "site": "h.assetreport",
+  "title": "솔표 블루맥스 가격 39만6천원, 후기 12건과 무료체험 조건",
+  "url": "https://h.assetreport.kr/2026/12/solpyo-bluemax-price-review-trial.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-02",
+  "tab": "건강",
+  "parts": [
+   "전신/면역"
+  ],
+  "type": "제품",
+  "price": 396000,
+  "priceBand": "10만원 이상",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "ha180",
+  "site": "h.assetreport",
+  "title": "페리덤 덴토락 후기 9,586건 분석 | 편도결석·효과 진짜일까",
+  "url": "https://h.assetreport.kr/2026/12/periderm-dentolac-review-effect-price.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-02",
+  "tab": "건강",
+  "parts": [
+   "입/구강",
+   "목",
+   "신장/비뇨"
+  ],
+  "type": "제품",
+  "price": 26500,
+  "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "hb193",
+  "site": "health.assetreport",
+  "title": "칙오프스트립 후기 414개·가격 19,900원, 브라질리언 전 체크",
+  "url": "https://health.assetreport.kr/2026/12/chickoff-strip-brazilian-wax-review.html",
+  "labels": [
+   "생활용품"
+  ],
+  "date": "2026-12-02",
+  "tab": "건강",
+  "parts": [
+   "얼굴/피부"
+  ],
+  "type": "제품",
+  "price": 19900,
+  "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "hb194",
+  "site": "health.assetreport",
+  "title": "킹스파워 이데셀크림 기미에 쓸 만할까? 성분·리뷰 1,918건·가격 정리",
+  "url": "https://health.assetreport.kr/2026/12/idecell-cream-kingspower-review-price.html",
+  "labels": [
+   "화장품"
+  ],
+  "date": "2026-12-02",
+  "tab": "뷰티",
+  "parts": [
+   "얼굴/피부"
+  ],
+  "type": "제품",
+  "price": 216000,
+  "priceBand": "10만원 이상",
+  "device": "",
+  "brand": ""
  }
 ]
