@@ -1,87 +1,83 @@
 {
- "checked": "2026-12-03T21:36:36Z",
+ "checked": "2026-12-04T11:06:05Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9523,
+   "rows": 9524,
    "first": "1990-01-04",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7606,
+   "rows": 7607,
    "first": "1996-07-02",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13089,
+   "rows": 13090,
    "first": "1975-01-02",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6919,
+   "rows": 6920,
    "first": "2000-01-03",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "vix",
-   "rows": 9329,
+   "rows": 9330,
    "first": "1990-01-02",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "hyg",
-   "rows": 4944,
+   "rows": 4945,
    "first": "2007-04-11",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "us10y",
-   "rows": 16212,
+   "rows": 16215,
    "first": "1962-01-02",
-   "last": "2026-11-30",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 3,
    "ok": true,
-   "errors": [
-    "treasury:10 Yr -> GET 실패: home.treasury.gov :: HTTP Error 404: Not Found"
-   ]
+   "errors": []
   },
   {
    "id": "us2y",
-   "rows": 12620,
+   "rows": 12623,
    "first": "1976-06-01",
-   "last": "2026-11-30",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 3,
    "ok": true,
-   "errors": [
-    "treasury:2 Yr -> GET 실패: home.treasury.gov :: HTTP Error 404: Not Found"
-   ]
+   "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5613,
+   "rows": 5614,
    "first": "2004-04-12",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -97,28 +93,28 @@
   },
   {
    "id": "wti",
-   "rows": 6599,
+   "rows": 6600,
    "first": "2000-08-23",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6588,
+   "rows": 6589,
    "first": "2000-08-30",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "btc",
-   "rows": 4154,
+   "rows": 4155,
    "first": "2015-07-20",
-   "last": "2026-12-02",
-   "changed": 0,
+   "last": "2026-12-03",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
