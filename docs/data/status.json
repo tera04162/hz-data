@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-04T11:06:05Z",
+ "checked": "2026-12-04T16:27:03Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9524,
    "first": "1990-01-04",
    "last": "2026-12-04",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,7 +15,7 @@
    "rows": 7607,
    "first": "1996-07-02",
    "last": "2026-12-04",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13090,
    "first": "1975-01-02",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6920,
    "first": "2000-01-03",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -42,7 +42,7 @@
    "rows": 9330,
    "first": "1990-01-02",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,7 +51,7 @@
    "rows": 4945,
    "first": "2007-04-11",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -60,7 +60,7 @@
    "rows": 16215,
    "first": "1962-01-02",
    "last": "2026-12-03",
-   "changed": 3,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -69,7 +69,7 @@
    "rows": 12623,
    "first": "1976-06-01",
    "last": "2026-12-03",
-   "changed": 3,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -96,7 +96,7 @@
    "rows": 6600,
    "first": "2000-08-23",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -105,7 +105,7 @@
    "rows": 6589,
    "first": "2000-08-30",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -114,7 +114,7 @@
    "rows": 4155,
    "first": "2015-07-20",
    "last": "2026-12-03",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
