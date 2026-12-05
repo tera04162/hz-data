@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T16:27:03Z",
+ "checked": "2026-12-05T03:41:23Z",
  "series": [
   {
    "id": "kospi",
@@ -21,37 +21,37 @@
   },
   {
    "id": "spx",
-   "rows": 13090,
+   "rows": 13091,
    "first": "1975-01-02",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6920,
+   "rows": 6921,
    "first": "2000-01-03",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "vix",
-   "rows": 9330,
+   "rows": 9331,
    "first": "1990-01-02",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "hyg",
-   "rows": 4945,
+   "rows": 4946,
    "first": "2007-04-11",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -93,28 +93,28 @@
   },
   {
    "id": "wti",
-   "rows": 6600,
+   "rows": 6601,
    "first": "2000-08-23",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6589,
+   "rows": 6590,
    "first": "2000-08-30",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "btc",
-   "rows": 4155,
+   "rows": 4156,
    "first": "2015-07-20",
-   "last": "2026-12-03",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
