@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-08T07:45:25Z",
+ "checked": "2026-12-08T19:49:22Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9526,
    "first": "1990-01-04",
    "last": "2026-12-08",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,7 +15,7 @@
    "rows": 7609,
    "first": "1996-07-02",
    "last": "2026-12-08",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13093,
    "first": "1975-01-02",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6922,
    "first": "2000-01-03",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -42,7 +42,7 @@
    "rows": 9332,
    "first": "1990-01-02",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,7 +51,7 @@
    "rows": 4947,
    "first": "2007-04-11",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -60,7 +60,7 @@
    "rows": 16217,
    "first": "1962-01-02",
    "last": "2026-12-07",
-   "changed": 2,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -69,7 +69,7 @@
    "rows": 12625,
    "first": "1976-06-01",
    "last": "2026-12-07",
-   "changed": 2,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -78,7 +78,7 @@
    "rows": 5616,
    "first": "2004-04-12",
    "last": "2026-12-08",
-   "changed": 2,
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -96,7 +96,7 @@
    "rows": 6602,
    "first": "2000-08-23",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -105,7 +105,7 @@
    "rows": 6591,
    "first": "2000-08-30",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -114,7 +114,7 @@
    "rows": 4159,
    "first": "2015-07-20",
    "last": "2026-12-07",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
