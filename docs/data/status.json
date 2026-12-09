@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-09T06:49:05Z",
+ "checked": "2026-12-09T22:47:36Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9527,
    "first": "1990-01-04",
    "last": "2026-12-09",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,24 +15,24 @@
    "rows": 7610,
    "first": "1996-07-02",
    "last": "2026-12-09",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13094,
+   "rows": 13095,
    "first": "1975-01-02",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6923,
+   "rows": 6924,
    "first": "2000-01-03",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -42,7 +42,7 @@
    "rows": 9333,
    "first": "1990-01-02",
    "last": "2026-12-08",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,24 +51,24 @@
    "rows": 4948,
    "first": "2007-04-11",
    "last": "2026-12-08",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "us10y",
-   "rows": 16218,
+   "rows": 16219,
    "first": "1962-01-02",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "us2y",
-   "rows": 12626,
+   "rows": 12627,
    "first": "1976-06-01",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -78,7 +78,7 @@
    "rows": 5617,
    "first": "2004-04-12",
    "last": "2026-12-09",
-   "changed": 2,
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -93,18 +93,18 @@
   },
   {
    "id": "wti",
-   "rows": 6603,
+   "rows": 6604,
    "first": "2000-08-23",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6592,
+   "rows": 6593,
    "first": "2000-08-30",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -114,7 +114,7 @@
    "rows": 4160,
    "first": "2015-07-20",
    "last": "2026-12-08",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
