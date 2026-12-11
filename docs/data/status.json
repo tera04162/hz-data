@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-11T00:45:18Z",
+ "checked": "2026-12-11T11:37:02Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9528,
+   "rows": 9529,
    "first": "1990-01-04",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7611,
+   "rows": 7612,
    "first": "1996-07-02",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13096,
    "first": "1975-01-02",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,25 +33,25 @@
    "rows": 6925,
    "first": "2000-01-03",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "vix",
-   "rows": 9334,
+   "rows": 9335,
    "first": "1990-01-02",
-   "last": "2026-12-09",
-   "changed": 0,
+   "last": "2026-12-10",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "hyg",
-   "rows": 4949,
+   "rows": 4950,
    "first": "2007-04-11",
-   "last": "2026-12-09",
-   "changed": 0,
+   "last": "2026-12-10",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -60,7 +60,7 @@
    "rows": 16220,
    "first": "1962-01-02",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -69,25 +69,25 @@
    "rows": 12628,
    "first": "1976-06-01",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5618,
+   "rows": 5619,
    "first": "2004-04-12",
-   "last": "2026-12-10",
+   "last": "2026-12-11",
    "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "dxy",
-   "rows": 5227,
+   "rows": 5245,
    "first": "2006-01-02",
-   "last": "2026-11-06",
-   "changed": 0,
+   "last": "2026-12-04",
+   "changed": 18,
    "ok": true,
    "errors": []
   },
@@ -96,7 +96,7 @@
    "rows": 6605,
    "first": "2000-08-23",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -105,7 +105,7 @@
    "rows": 6594,
    "first": "2000-08-30",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -114,7 +114,7 @@
    "rows": 4162,
    "first": "2015-07-20",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
