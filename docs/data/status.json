@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-11T11:37:02Z",
+ "checked": "2026-12-12T00:51:34Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9529,
    "first": "1990-01-04",
    "last": "2026-12-11",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,25 +15,25 @@
    "rows": 7612,
    "first": "1996-07-02",
    "last": "2026-12-11",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13096,
+   "rows": 13097,
    "first": "1975-01-02",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6925,
+   "rows": 6926,
    "first": "2000-01-03",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -42,7 +42,7 @@
    "rows": 9335,
    "first": "1990-01-02",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,25 +51,25 @@
    "rows": 4950,
    "first": "2007-04-11",
    "last": "2026-12-10",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "us10y",
-   "rows": 16220,
+   "rows": 16221,
    "first": "1962-01-02",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "us2y",
-   "rows": 12628,
+   "rows": 12629,
    "first": "1976-06-01",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -87,34 +87,34 @@
    "rows": 5245,
    "first": "2006-01-02",
    "last": "2026-12-04",
-   "changed": 18,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "wti",
-   "rows": 6605,
+   "rows": 6606,
    "first": "2000-08-23",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "gold",
-   "rows": 6594,
+   "rows": 6595,
    "first": "2000-08-30",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "btc",
-   "rows": 4162,
+   "rows": 4163,
    "first": "2015-07-20",
-   "last": "2026-12-10",
-   "changed": 0,
+   "last": "2026-12-11",
+   "changed": 3,
    "ok": true,
    "errors": []
   }
