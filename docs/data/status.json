@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T11:53:04Z",
+ "checked": "2026-12-13T09:42:03Z",
  "series": [
   {
    "id": "kospi",
@@ -42,7 +42,7 @@
    "rows": 9336,
    "first": "1990-01-02",
    "last": "2026-12-11",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,7 +51,7 @@
    "rows": 4951,
    "first": "2007-04-11",
    "last": "2026-12-11",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -78,7 +78,7 @@
    "rows": 5619,
    "first": "2004-04-12",
    "last": "2026-12-11",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -111,10 +111,10 @@
   },
   {
    "id": "btc",
-   "rows": 4163,
+   "rows": 4164,
    "first": "2015-07-20",
-   "last": "2026-12-11",
-   "changed": 0,
+   "last": "2026-12-12",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
