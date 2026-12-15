@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-15T04:05:22Z",
+ "checked": "2026-12-15T16:06:00Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9530,
+   "rows": 9531,
    "first": "1990-01-04",
-   "last": "2026-12-14",
-   "changed": 0,
+   "last": "2026-12-15",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7613,
+   "rows": 7614,
    "first": "1996-07-02",
-   "last": "2026-12-14",
-   "changed": 0,
+   "last": "2026-12-15",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13098,
    "first": "1975-01-02",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6927,
    "first": "2000-01-03",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -42,7 +42,7 @@
    "rows": 9337,
    "first": "1990-01-02",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,7 +51,7 @@
    "rows": 4952,
    "first": "2007-04-11",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -60,7 +60,7 @@
    "rows": 16222,
    "first": "1962-01-02",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -69,15 +69,15 @@
    "rows": 12630,
    "first": "1976-06-01",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5620,
+   "rows": 5621,
    "first": "2004-04-12",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -96,7 +96,7 @@
    "rows": 6607,
    "first": "2000-08-23",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -105,7 +105,7 @@
    "rows": 6596,
    "first": "2000-08-30",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -114,7 +114,7 @@
    "rows": 4166,
    "first": "2015-07-20",
    "last": "2026-12-14",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
