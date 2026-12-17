@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-17T02:32:28Z",
+ "checked": "2026-12-17T14:40:16Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9532,
+   "rows": 9533,
    "first": "1990-01-04",
-   "last": "2026-12-16",
-   "changed": 0,
+   "last": "2026-12-17",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7615,
+   "rows": 7616,
    "first": "1996-07-02",
-   "last": "2026-12-16",
-   "changed": 0,
+   "last": "2026-12-17",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13100,
    "first": "1975-01-02",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6929,
    "first": "2000-01-03",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -42,7 +42,7 @@
    "rows": 9339,
    "first": "1990-01-02",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -51,7 +51,7 @@
    "rows": 4954,
    "first": "2007-04-11",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -60,7 +60,7 @@
    "rows": 16224,
    "first": "1962-01-02",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -69,15 +69,15 @@
    "rows": 12632,
    "first": "1976-06-01",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5622,
+   "rows": 5623,
    "first": "2004-04-12",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -96,25 +96,29 @@
    "rows": 6609,
    "first": "2000-08-23",
    "last": "2026-12-16",
-   "changed": 1,
-   "ok": true,
-   "errors": []
+   "changed": 0,
+   "ok": false,
+   "errors": [
+    "naver_mi:energy/CLcv1 -> GET 실패: api.stock.naver.com :: HTTP Error 401: Unauthorized"
+   ]
   },
   {
    "id": "gold",
    "rows": 6598,
    "first": "2000-08-30",
    "last": "2026-12-16",
-   "changed": 1,
-   "ok": true,
-   "errors": []
+   "changed": 0,
+   "ok": false,
+   "errors": [
+    "naver_mi:metals/GCcv1 -> GET 실패: api.stock.naver.com :: HTTP Error 401: Unauthorized"
+   ]
   },
   {
    "id": "btc",
    "rows": 4168,
    "first": "2015-07-20",
    "last": "2026-12-16",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
