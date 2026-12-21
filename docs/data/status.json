@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-21T01:22:04Z",
+ "checked": "2026-12-21T17:17:25Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9534,
+   "rows": 9535,
    "first": "1990-01-04",
-   "last": "2026-12-18",
-   "changed": 0,
+   "last": "2026-12-21",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7617,
+   "rows": 7618,
    "first": "1996-07-02",
-   "last": "2026-12-18",
-   "changed": 0,
+   "last": "2026-12-21",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -66,9 +66,7 @@
    "last": "2026-12-18",
    "changed": 0,
    "ok": true,
-   "errors": [
-    "dbnomics:FED/H15/RIFLGFCY10_N.B -> GET 실패: api.db.nomics.world :: HTTP Error 500: INTERNAL SERVER ERROR"
-   ]
+   "errors": []
   },
   {
    "id": "us2y",
@@ -77,16 +75,14 @@
    "last": "2026-12-18",
    "changed": 0,
    "ok": true,
-   "errors": [
-    "dbnomics:FED/H15/RIFLGFCY02_N.B -> GET 실패: api.db.nomics.world :: HTTP Error 500: INTERNAL SERVER ERROR"
-   ]
+   "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5624,
+   "rows": 5625,
    "first": "2004-04-12",
-   "last": "2026-12-18",
-   "changed": 0,
+   "last": "2026-12-21",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -96,10 +92,8 @@
    "first": "2006-01-02",
    "last": "2026-12-04",
    "changed": 0,
-   "ok": false,
-   "errors": [
-    "dbnomics:FED/H10/JRXWTFB_N.B -> api.db.nomics.world 이번 실행에서 건너뜀(연속 실패)"
-   ]
+   "ok": true,
+   "errors": []
   },
   {
    "id": "wti",
@@ -128,7 +122,7 @@
    "rows": 4172,
    "first": "2015-07-20",
    "last": "2026-12-20",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
