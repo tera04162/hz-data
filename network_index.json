@@ -11451,5 +11451,26 @@
   "priceBand": "10만원 이상",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "hb195",
+  "site": "health.assetreport",
+  "title": "모발콜라겐3270 후기 4,682개·가격·효능, 24주 6박스 계산법",
+  "url": "https://health.assetreport.kr/2026/12/hair-collagen-3270-review-price-effect.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-23",
+  "tab": "건강",
+  "parts": [
+   "머리/두피",
+   "모발",
+   "얼굴/피부"
+  ],
+  "type": "제품",
+  "price": 35200,
+  "priceBand": "3~5만원",
+  "device": "",
+  "brand": ""
  }
 ]
