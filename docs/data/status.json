@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T15:16:44Z",
+ "checked": "2026-12-26T02:26:37Z",
  "series": [
   {
    "id": "kospi",
@@ -119,10 +119,10 @@
   },
   {
    "id": "btc",
-   "rows": 4176,
+   "rows": 4177,
    "first": "2015-07-20",
-   "last": "2026-12-24",
-   "changed": 0,
+   "last": "2026-12-25",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
