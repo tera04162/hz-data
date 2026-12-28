@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-28T02:14:59Z",
+ "checked": "2026-12-28T18:15:28Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9538,
+   "rows": 9539,
    "first": "1990-01-04",
-   "last": "2026-12-24",
-   "changed": 0,
+   "last": "2026-12-28",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7621,
+   "rows": 7622,
    "first": "1996-07-02",
-   "last": "2026-12-24",
-   "changed": 0,
+   "last": "2026-12-28",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -79,9 +79,9 @@
   },
   {
    "id": "usdkrw",
-   "rows": 5628,
+   "rows": 5629,
    "first": "2004-04-12",
-   "last": "2026-12-24",
+   "last": "2026-12-28",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -122,7 +122,7 @@
    "rows": 4179,
    "first": "2015-07-20",
    "last": "2026-12-27",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
