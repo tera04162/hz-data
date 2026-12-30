@@ -11472,5 +11472,43 @@
   "priceBand": "3~5만원",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "ha181",
+  "site": "h.assetreport",
+  "title": "더복력 가격 329,000원, 하루 1만 원 값 할까? 효능·부작용·후기",
+  "url": "https://h.assetreport.kr/2026/12/deobokryeok-rubus-oil-price-side-effects.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-30",
+  "tab": "건강",
+  "parts": [
+   "심혈관/순환"
+  ],
+  "type": "제품",
+  "price": 329000,
+  "priceBand": "10만원 이상",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "hb196",
+  "site": "health.assetreport",
+  "title": "투엑스비 츄어블 240정 가격·성분, 하루 몇 정? 쥬니어와 차이",
+  "url": "https://health.assetreport.kr/2026/12/2xb-chewable-price-ingredients-dosage.html",
+  "labels": [
+   "의약품"
+  ],
+  "date": "2026-12-30",
+  "tab": "건강",
+  "parts": [
+   "전신/면역"
+  ],
+  "type": "제품",
+  "price": 20000,
+  "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
  }
 ]
