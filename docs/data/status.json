@@ -1,21 +1,21 @@
 {
- "checked": "2026-12-30T02:47:58Z",
+ "checked": "2026-12-30T15:38:55Z",
  "series": [
   {
    "id": "kospi",
-   "rows": 9540,
+   "rows": 9541,
    "first": "1990-01-04",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "kosdaq",
-   "rows": 7623,
+   "rows": 7624,
    "first": "1996-07-02",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -24,7 +24,7 @@
    "rows": 13108,
    "first": "1975-01-02",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6937,
    "first": "2000-01-03",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": [
     "nasdaq_api:index/COMP -> GET 실패: api.nasdaq.com :: The read operation timed out"
@@ -44,7 +44,7 @@
    "rows": 9347,
    "first": "1990-01-02",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -64,7 +64,7 @@
    "rows": 16232,
    "first": "1962-01-02",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -73,15 +73,15 @@
    "rows": 12640,
    "first": "1976-06-01",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "usdkrw",
-   "rows": 5630,
+   "rows": 5631,
    "first": "2004-04-12",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "changed": 1,
    "ok": true,
    "errors": []
@@ -122,7 +122,7 @@
    "rows": 4181,
    "first": "2015-07-20",
    "last": "2026-12-29",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
