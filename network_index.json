@@ -11281,7 +11281,7 @@
  {
   "id": "hz218",
   "site": "healthzzang",
-  "title": "퓨렉신 우로비콘 후기 리뷰 4,383건 | 가격·성분·효능 정리",
+  "title": "퓨렉신 우로비콘 후기 리뷰 10,267건 | 가격·성분·효능 정리",
   "url": "https://www.healthzzang.com/2026/11/purexin-urobicon-review-price-ingredients.html",
   "labels": [
    "건강식품"
@@ -11508,6 +11508,26 @@
   "type": "제품",
   "price": 20000,
   "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "hb197",
+  "site": "health.assetreport",
+  "title": "알레논필 효능 가격 | 72,800원 사기 전 볼 성분·부작용",
+  "url": "https://health.assetreport.kr/2026/12/alenonfil-price-ingredients-side-effects.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2026-12-30",
+  "tab": "건강",
+  "parts": [
+   "전신/면역",
+   "생식기/전립선"
+  ],
+  "type": "제품",
+  "price": 72800,
+  "priceBand": "5~10만원",
   "device": "",
   "brand": ""
  }
