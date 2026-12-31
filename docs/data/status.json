@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-30T15:38:55Z",
+ "checked": "2026-12-31T02:51:38Z",
  "series": [
   {
    "id": "kospi",
    "rows": 9541,
    "first": "1990-01-04",
    "last": "2026-12-30",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -15,25 +15,25 @@
    "rows": 7624,
    "first": "1996-07-02",
    "last": "2026-12-30",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
   {
    "id": "spx",
-   "rows": 13108,
+   "rows": 13109,
    "first": "1975-01-02",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "nasdaq",
-   "rows": 6937,
+   "rows": 6938,
    "first": "2000-01-03",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": [
     "nasdaq_api:index/COMP -> GET 실패: api.nasdaq.com :: The read operation timed out"
@@ -41,10 +41,10 @@
   },
   {
    "id": "vix",
-   "rows": 9347,
+   "rows": 9348,
    "first": "1990-01-02",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -61,19 +61,19 @@
   },
   {
    "id": "us10y",
-   "rows": 16232,
+   "rows": 16233,
    "first": "1962-01-02",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
   {
    "id": "us2y",
-   "rows": 12640,
+   "rows": 12641,
    "first": "1976-06-01",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   },
@@ -119,10 +119,10 @@
   },
   {
    "id": "btc",
-   "rows": 4181,
+   "rows": 4182,
    "first": "2015-07-20",
-   "last": "2026-12-29",
-   "changed": 0,
+   "last": "2026-12-30",
+   "changed": 1,
    "ok": true,
    "errors": []
   }
