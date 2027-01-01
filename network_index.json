@@ -11530,5 +11530,24 @@
   "priceBand": "5~10만원",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "hb198",
+  "site": "health.assetreport",
+  "title": "베로자 듀얼립 전색상 6가지 후기, 24시간 지속의 숨은 조건",
+  "url": "https://health.assetreport.kr/2027/01/veroza-dual-lip-tint-color-review.html",
+  "labels": [
+   "화장품"
+  ],
+  "date": "2027-01-01",
+  "tab": "뷰티",
+  "parts": [
+   "얼굴/피부"
+  ],
+  "type": "제품",
+  "price": 23500,
+  "priceBand": "1~3만원",
+  "device": "",
+  "brand": ""
  }
 ]
