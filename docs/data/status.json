@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01T02:52:16Z",
+ "checked": "2027-01-01T16:09:14Z",
  "series": [
   {
    "id": "kospi",
@@ -24,7 +24,7 @@
    "rows": 13110,
    "first": "1975-01-02",
    "last": "2026-12-31",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -33,7 +33,7 @@
    "rows": 6939,
    "first": "2000-01-03",
    "last": "2026-12-31",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": [
     "nasdaq_api:index/COMP -> GET 실패: api.nasdaq.com :: The read operation timed out"
@@ -44,7 +44,7 @@
    "rows": 9349,
    "first": "1990-01-02",
    "last": "2026-12-31",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   },
@@ -126,7 +126,7 @@
    "rows": 4183,
    "first": "2015-07-20",
    "last": "2026-12-31",
-   "changed": 1,
+   "changed": 0,
    "ok": true,
    "errors": []
   }
