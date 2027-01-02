@@ -11549,5 +11549,44 @@
   "priceBand": "1~3만원",
   "device": "",
   "brand": ""
+ },
+ {
+  "id": "ha182",
+  "site": "h.assetreport",
+  "title": "투엑스비 트리플 가격 하루 317원부터 | 멀티플 차이와 주의할 사람",
+  "url": "https://h.assetreport.kr/2027/01/2xb-triple-price-ingredients-multiple.html",
+  "labels": [
+   "건강식품"
+  ],
+  "date": "2027-01-02",
+  "tab": "건강",
+  "parts": [
+   "전신/면역",
+   "근육/관절"
+  ],
+  "type": "제품",
+  "price": 80000,
+  "priceBand": "5~10만원",
+  "device": "",
+  "brand": ""
+ },
+ {
+  "id": "ha183",
+  "site": "h.assetreport",
+  "title": "쏙모팩 후기·부작용, 네이버페이 결제는 7일 체험 환불 제외",
+  "url": "https://h.assetreport.kr/2027/01/ssokmo-pack-review-price-side-effects.html",
+  "labels": [
+   "화장품"
+  ],
+  "date": "2027-01-02",
+  "tab": "뷰티",
+  "parts": [
+   "얼굴/피부"
+  ],
+  "type": "제품",
+  "price": 39900,
+  "priceBand": "3~5만원",
+  "device": "",
+  "brand": ""
  }
 ]
